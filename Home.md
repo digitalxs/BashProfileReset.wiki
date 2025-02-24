@@ -45,7 +45,7 @@ sudo ./reset-bash-profile.sh johndoe
 
 ## What the Script Does
 
-1. Creates a timestamped backup directory in the userhttps://github.com/digitalxs/BashProfileReset/raw/refs/heads/main/reset-bash-profile.sh's home folder
+1. Creates a timestamped backup directory in the user home folder
 2. Backs up existing `.bashrc`, `.profile`, and `.bash_logout` files
 3. Copies default configuration files from `/etc/skel/`
 4. Sets appropriate ownership and permissions
@@ -111,8 +111,9 @@ Luis Miguel P. Freitas - 2025
 
 ## Version History
 
-- 1.0.1 (2024-02-23)
-  - Initial release
+- 1.0.2 (2024-02-23)
+  - Some corrections and bugfixes
   - Basic functionality for resetting bash profile
   - Automatic backups with timestamps
+  - Changed curl to wget
     
